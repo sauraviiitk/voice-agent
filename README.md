@@ -217,7 +217,7 @@ neither answers it.
 | Trace | Command | Link |
 |---|---|---|
 | Successful | `voice-agent call V01 --scripted` | [Open trace](https://smith.langchain.com/public/61e532a8-04cb-45c2-bdd4-3a44e303a06f/r/01a2bcca-ef9d-70de-87dd-f0572eb0cd19?start_time=2026-12-28T13%3A15%3A45.949715Z) |
-| Failed | `voice-agent call V01 --scripted --simulate-llm-failure` | _to be added_ |
+| Failed | `voice-agent call V01 --scripted --simulate-llm-failure` | [Open trace](https://smith.langchain.com/public/74b41ad1-2a51-4a73-ab41-503621882866/r/01a2bccb-3618-7543-a639-a4346a097979?start_time=2026-12-28T13%3A16%3A03.992363Z) |
 
 The failure is triggered on purpose: both model tries fail, the case goes to a human and the slot is held.
 
