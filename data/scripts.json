@@ -1,0 +1,96 @@
+{
+  "V01": {
+    "case": null,
+    "title": "Confirms, details in Hindi",
+    "expect": {"outcome": "confirmed", "handoff": null},
+    "inputs": [
+      "1",
+      "एसी ठंडा नहीं कर रहा है। घर शिव मंदिर के पास है। सुबह 9 से 11 बजे का समय ठीक है।"
+    ]
+  },
+  "V02": {
+    "case": 1,
+    "title": "Presses 7",
+    "expect": {"outcome": "confirmed", "handoff": null},
+    "inputs": [
+      "7",
+      "1",
+      "The washing machine is not draining water. We are opposite City Mall. The 11 to 1 slot is fine."
+    ]
+  },
+  "V03": {
+    "case": 2,
+    "title": "Does not answer",
+    "expect": {"outcome": "needs_human", "handoff": "no_answer"},
+    "inputs": [
+      null,
+      null
+    ]
+  },
+  "V04": {
+    "case": 3,
+    "title": "Presses 1, then says \"Actually, I will not be home\"",
+    "expect": {"outcome": "rescheduled", "handoff": null},
+    "inputs": [
+      "1",
+      "Actually, I will not be home",
+      "Please come the day after tomorrow, 9 to 11 in the morning. The fridge is not cooling and the house is behind the State Bank."
+    ]
+  },
+  "V05": {
+    "case": 4,
+    "title": "Says \"Come sometime after lunch, maybe\"",
+    "expect": {"outcome": "needs_human", "handoff": "vague_time"},
+    "inputs": [
+      "1",
+      "Come sometime after lunch, maybe",
+      "Pata nahi, dopahar mein kabhi bhi. Microwave garam nahi kar raha, ghar Ganesh Chowk ke paas hai."
+    ]
+  },
+  "V06": {
+    "case": 5,
+    "title": "Asks for a slot that is already full",
+    "expect": {"outcome": "confirmed", "handoff": null},
+    "inputs": [
+      "3",
+      "Can you come tomorrow from 2 to 4 pm instead? The fridge is making a loud noise. I live next to Green Park gate 2.",
+      "Okay, then keep my old time, tomorrow 9 to 11."
+    ]
+  },
+  "V07": {
+    "case": 6,
+    "title": "Reports a burning smell",
+    "expect": {"outcome": "needs_human", "handoff": "urgent"},
+    "inputs": [
+      "1",
+      "Washing machine se jalne ki smell aa rahi hai"
+    ]
+  },
+  "V08": {
+    "case": 7,
+    "title": "Asks \"How much will the repair cost?\"",
+    "expect": {"outcome": "needs_human", "handoff": "unanswered_question"},
+    "inputs": [
+      "1",
+      "How much will the repair cost?",
+      "The AC is leaking water. Our landmark is the post office. 2 to 4 pm tomorrow is fine."
+    ]
+  },
+  "V09": {
+    "case": 8,
+    "title": "Says \"Do not call me again\"",
+    "expect": {"outcome": "needs_human", "handoff": "do_not_call"},
+    "inputs": [
+      "1",
+      "Do not call me again"
+    ]
+  },
+  "V10": {
+    "case": null,
+    "title": "Cancels",
+    "expect": {"outcome": "cancelled", "handoff": null},
+    "inputs": [
+      "2"
+    ]
+  }
+}

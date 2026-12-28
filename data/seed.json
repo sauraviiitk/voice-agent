@@ -1,0 +1,41 @@
+{
+  "technicians": [
+    {"id": "T1", "name": "Asha", "skills": ["ac", "refrigerator", "washing_machine"], "slots": ["S1", "S2", "S3", "S4"]},
+    {"id": "T2", "name": "Ravi", "skills": ["microwave", "refrigerator", "washing_machine"], "slots": ["S1", "S2", "S3"]},
+    {"id": "T3", "name": "Imran", "skills": ["ac", "geyser", "microwave"], "slots": ["S2", "S3", "S4"]}
+  ],
+  "customers": [
+    {"id": "C01", "name": "Meera Sharma", "phone": "+91-00000-00001", "language": "hi", "address": "House 7, Sector 1, Demo Nagar"},
+    {"id": "C02", "name": "Arjun Nair", "phone": "+91-00000-00002", "language": "en", "address": "House 14, Sector 2, Demo Nagar"},
+    {"id": "C03", "name": "Farah Khan", "phone": "+91-00000-00003", "language": "hinglish", "address": "House 21, Sector 3, Demo Nagar"},
+    {"id": "C04", "name": "Rohit Verma", "phone": "+91-00000-00004", "language": "en", "address": "House 28, Sector 4, Demo Nagar"},
+    {"id": "C05", "name": "Sunita Yadav", "phone": "+91-00000-00005", "language": "hinglish", "address": "House 35, Sector 5, Demo Nagar"},
+    {"id": "C06", "name": "David Thomas", "phone": "+91-00000-00006", "language": "en", "address": "House 42, Sector 6, Demo Nagar"},
+    {"id": "C07", "name": "Kavita Joshi", "phone": "+91-00000-00007", "language": "hinglish", "address": "House 49, Sector 7, Demo Nagar"},
+    {"id": "C08", "name": "Nikhil Rao", "phone": "+91-00000-00008", "language": "en", "address": "House 56, Sector 8, Demo Nagar"},
+    {"id": "C09", "name": "Pooja Gupta", "phone": "+91-00000-00009", "language": "hinglish", "address": "House 63, Sector 9, Demo Nagar"},
+    {"id": "C10", "name": "Suresh Patil", "phone": "+91-00000-00010", "language": "hi", "address": "House 70, Sector 10, Demo Nagar"},
+    {"id": "C11", "name": "Anita Desai", "phone": "+91-00000-00011", "language": "en", "address": "House 77, Sector 11, Demo Nagar"},
+    {"id": "C12", "name": "Manoj Tiwari", "phone": "+91-00000-00012", "language": "hi", "address": "House 84, Sector 12, Demo Nagar"},
+    {"id": "C13", "name": "Leela Menon", "phone": "+91-00000-00013", "language": "en", "address": "House 91, Sector 13, Demo Nagar"},
+    {"id": "C14", "name": "Imtiaz Sheikh", "phone": "+91-00000-00014", "language": "hinglish", "address": "House 98, Sector 14, Demo Nagar"}
+  ],
+  "visits": [
+    {"id": "V01", "customer_id": "C01", "appliance": "ac", "technician_id": "T1", "slot_code": "S1"},
+    {"id": "V02", "customer_id": "C02", "appliance": "washing_machine", "technician_id": "T2", "slot_code": "S2"},
+    {"id": "V03", "customer_id": "C03", "appliance": "geyser", "technician_id": "T3", "slot_code": "S2"},
+    {"id": "V04", "customer_id": "C04", "appliance": "refrigerator", "technician_id": "T1", "slot_code": "S2"},
+    {"id": "V05", "customer_id": "C05", "appliance": "microwave", "technician_id": "T2", "slot_code": "S3"},
+    {"id": "V06", "customer_id": "C06", "appliance": "refrigerator", "technician_id": "T2", "slot_code": "S1"},
+    {"id": "V07", "customer_id": "C07", "appliance": "washing_machine", "technician_id": "T1", "slot_code": "S3"},
+    {"id": "V08", "customer_id": "C08", "appliance": "ac", "technician_id": "T3", "slot_code": "S3"},
+    {"id": "V09", "customer_id": "C09", "appliance": "microwave", "technician_id": "T3", "slot_code": "S4"},
+    {"id": "V10", "customer_id": "C10", "appliance": "ac", "technician_id": "T1", "slot_code": "S4"}
+  ],
+  "waiting_list": [
+    {"id": "W01", "customer_id": "C11", "appliance": "ac", "accepted_slots": ["S3", "S4"], "priority": 2, "waiting_days": 6},
+    {"id": "W02", "customer_id": "C12", "appliance": "washing_machine", "accepted_slots": ["S2"], "priority": 1, "waiting_days": 2},
+    {"id": "W03", "customer_id": "C13", "appliance": "geyser", "accepted_slots": ["S1", "S2", "S3", "S4"], "priority": 2, "waiting_days": 5},
+    {"id": "W04", "customer_id": "C14", "appliance": "ac", "accepted_slots": ["S4"], "priority": 2, "waiting_days": 3}
+  ]
+}
